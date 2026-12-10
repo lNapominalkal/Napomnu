@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color gray_light
+color gray_text
+color green_main
+color red_main
+color white
+color yellow_main
+id btnAdd
+id btnGreen
+id btnPickDate
+id btnRed
+id btnSave
+id btnYellow
+id etTitle
+id recyclerView
+id tvDate
+id tvTitle
+id tvUrgency
+layout activity_add_reminder
+layout activity_main
+layout item_reminder
+string app_name
+style AppTheme

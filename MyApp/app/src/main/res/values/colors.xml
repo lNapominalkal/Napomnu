@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1A1A1A</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_text">#757575</color>
+
+    <!-- Резкие акценты -->
+    <color name="red_main">#D32F2F</color>
+    <color name="yellow_main">#FBC02D</color>
+    <color name="green_main">#388E3C</color>
+</resources>
