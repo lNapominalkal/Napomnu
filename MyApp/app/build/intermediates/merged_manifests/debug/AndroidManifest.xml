@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.mrfalid.reminders"
-    android:versionCode="1"
-    android:versionName="1.0" >
+    android:versionCode="2"
+    android:versionName="2.0" >
 
     <uses-sdk
         android:minSdkVersion="24"
         android:targetSdkVersion="34" />
 
-    <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
@@ -25,8 +24,10 @@
         android:debuggable="true"
         android:extractNativeLibs="false"
         android:icon="@android:drawable/sym_def_app_icon"
-        android:label="MrFalid Reminder"
+        android:label="Напоминалка by MrFalid"
         android:theme="@style/AppTheme" >
+
+        <!-- Главный экран (список напоминаний) -->
         <activity
             android:name="com.mrfalid.reminders.MainActivity"
             android:exported="true" >
@@ -36,9 +37,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name="com.mrfalid.reminders.RegisterActivity" />
-        <activity android:name="com.mrfalid.reminders.VerifyActivity" />
-        <activity android:name="com.mrfalid.reminders.RemindersActivity" />
         <activity android:name="com.mrfalid.reminders.AddReminderActivity" />
 
         <receiver

@@ -1,52 +1,48 @@
 package com.mrfalid.reminders
 
+import android.Manifest
+import android.app.NotificationChannel
+import android.app.NotificationManager
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.Build
 import android.os.Bundle
-import android.widget.Toast
-import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.button.MaterialButton
-import com.google.android.material.textfield.TextInputEditText
 
 class MainActivity : AppCompatActivity() {
+    companion object { const val CHANNEL_ID = "reminders_channel" }
     private lateinit var db: DatabaseHelper
+    private lateinit var adapter: ReminderAdapter
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        if (getSharedPreferences("app", MODE_PRIVATE).getBoolean("logged_in", false)) {
-            startActivity(Intent(this, RemindersActivity::class.java)); finish(); return
-        }
         setContentView(R.layout.activity_main)
         db = DatabaseHelper(this)
 
-        val etEmail = findViewById<TextInputEditText>(R.id.etEmail)
-        val etPassword = findViewById<TextInputEditText>(R.id.etPassword)
-
-        findViewById<MaterialButton>(R.id.btnLogin).setOnClickListener {
-            val email = etEmail.text?.toString()?.trim() ?: ""
-            val pass = etPassword.text?.toString() ?: ""
-            if (email.isEmpty() || pass.isEmpty()) { Toast.makeText(this, "Заполни поля", Toast.LENGTH_SHORT).show() }
-            else if (!db.login(email, pass)) { Toast.makeText(this, "Неверный email или пароль", Toast.LENGTH_SHORT).show() }
-            else { sendCodeAndVerify(email) }
+        if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1)
         }
-        findViewById<MaterialButton>(R.id.btnRegister).setOnClickListener { startActivity(Intent(this, RegisterActivity::class.java)) }
+        createChannel()
+
+        val rv = findViewById<RecyclerView>(R.id.recyclerView)
+        rv.layoutManager = LinearLayoutManager(this)
+        adapter = ReminderAdapter(db.getReminders()) { db.deleteReminder(it.id); refresh() }
+        rv.adapter = adapter
+
+        findViewById<MaterialButton>(R.id.btnAdd).setOnClickListener {
+            startActivity(Intent(this, AddReminderActivity::class.java))
+        }
     }
 
-    private fun sendCodeAndVerify(email: String) {
-        val code = (100000..999999).random().toString()
-        val progress = AlertDialog.Builder(this).setMessage("Отправляем код...").setCancelable(false).show()
+    override fun onResume() { super.onResume(); if (::adapter.isInitialized) refresh() }
+    private fun refresh() { adapter.update(db.getReminders()) }
 
-        EmailSender.sendCode(email, code) { ok, err ->
-            progress.dismiss()
-            if (ok) {
-                AlertDialog.Builder(this)
-                    .setTitle("Код отправлен 📧")
-                    .setMessage("Проверь почту $email (и папку Спам)")
-                    .setPositiveButton("Ввести код") { _, _ ->
-                        val i = Intent(this, VerifyActivity::class.java)
-                        i.putExtra("email", email); i.putExtra("code", code); startActivity(i)
-                    }.show()
-            } else { Toast.makeText(this, "Ошибка: $err", Toast.LENGTH_LONG).show() }
+    private fun createChannel() {
+        if (Build.VERSION.SDK_INT >= 26) {
+            getSystemService(NotificationManager::class.java).createNotificationChannel(NotificationChannel(CHANNEL_ID, "Напоминания", NotificationManager.IMPORTANCE_HIGH))
         }
     }
 }

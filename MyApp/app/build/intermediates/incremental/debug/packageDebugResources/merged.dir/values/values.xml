@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="accent_green">#00B894</color>
-    <color name="accent_red">#E17055</color>
-    <color name="accent_yellow">#FDCB6E</color>
-    <color name="bg_dark">#1A1A2E</color>
-    <color name="card">#2D2D44</color>
-    <color name="primary">#0F3460</color>
-    <color name="text_light">#EAEAEA</color>
-    <color name="text_muted">#B2B2B2</color>
+    <color name="black">#1A1A1A</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_text">#757575</color>
+    <color name="green_main">#388E3C</color>
+    <color name="red_main">#D32F2F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="yellow_main">#FBC02D</color>
     <string name="app_name">MrFalid Reminder</string>
-    <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="android:statusBarColor">@color/bg_dark</item>
-        <item name="android:navigationBarColor">@color/bg_dark</item>
-        <item name="android:windowBackground">@color/bg_dark</item>
+    <style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowBackground">@color/white</item>
     </style>
 </resources>

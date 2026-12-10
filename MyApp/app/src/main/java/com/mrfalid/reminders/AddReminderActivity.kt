@@ -54,7 +54,7 @@ class AddReminderActivity : AppCompatActivity() {
         findViewById<MaterialButton>(R.id.btnSave).setOnClickListener {
             val title = etTitle.text?.toString()?.trim() ?: ""
             if (title.isEmpty()) { Toast.makeText(this, "Введи текст", Toast.LENGTH_SHORT).show(); return@setOnClickListener }
-            val id = db.addReminder(getSharedPreferences("app", MODE_PRIVATE).getString("email", "") ?: "", title, selected.timeInMillis, urgency)
+            val id = db.addReminder(title, selected.timeInMillis, urgency)
             scheduleAlarm(id.toInt(), title, selected.timeInMillis)
             finish()
         }

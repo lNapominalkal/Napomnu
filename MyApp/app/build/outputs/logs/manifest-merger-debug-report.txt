@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:2:1-28:12
-INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml:2:1-28:12
-INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml:2:1-28:12
-INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml:2:1-28:12
+ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:2:1-25:12
+INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml:2:1-25:12
+INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml:2:1-25:12
+INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml:2:1-25:12
 MERGED from [com.google.android.material:material:1.11.0] /root/.gradle/caches/transforms-3/9740f4e805b4a657fb9f820119e96761/transformed/material-1.11.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /root/.gradle/caches/transforms-3/077eac664fe55ea786b5df1bce2e6f5b/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /root/.gradle/caches/transforms-3/33da22cd40fe2f22bdd2b7f4f0eb4e08/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
@@ -54,25 +54,21 @@ MERGED from [androidx.print:print:1.0.0] /root/.gradle/caches/transforms-3/44859
 		INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml
 	xmlns:android
 		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:2:11-69
-uses-permission#android.permission.INTERNET
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:4:5-67
-	android:name
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:4:22-64
 uses-permission#android.permission.POST_NOTIFICATIONS
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:5:5-77
+ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:4:5-77
 	android:name
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:5:22-74
+		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:4:22-74
 uses-permission#android.permission.SCHEDULE_EXACT_ALARM
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:6:5-79
+ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:5:5-79
 	android:name
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:6:22-76
+		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:5:22-76
 uses-permission#android.permission.USE_EXACT_ALARM
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:7:5-74
+ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:6:5-74
 	android:name
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:7:22-71
+		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:6:22-71
 application
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:9:5-27:19
-INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml:9:5-27:19
+ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:8:5-24:19
+INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml:8:5-24:19
 MERGED from [com.google.android.material:material:1.11.0] /root/.gradle/caches/transforms-3/9740f4e805b4a657fb9f820119e96761/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] /root/.gradle/caches/transforms-3/9740f4e805b4a657fb9f820119e96761/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /root/.gradle/caches/transforms-3/33da22cd40fe2f22bdd2b7f4f0eb4e08/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
@@ -94,13 +90,13 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] /root/.gradle/caches/transf
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] /root/.gradle/caches/transforms-3/2916ab2c1440ffa3fec3355c5414291a/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
 	android:label
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:12:9-41
+		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:11:9-47
 	android:icon
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:11:9-58
+		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:10:9-58
 	android:allowBackup
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:10:9-35
+		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:9:9-35
 	android:theme
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:13:9-40
+		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:12:9-40
 activity#com.mrfalid.reminders.MainActivity
 ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:15:9-20:20
 	android:exported
@@ -117,28 +113,16 @@ category#android.intent.category.LAUNCHER
 ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:18:17-77
 	android:name
 		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:18:27-74
-activity#com.mrfalid.reminders.RegisterActivity
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:21:9-54
-	android:name
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:21:19-51
-activity#com.mrfalid.reminders.VerifyActivity
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:22:9-52
-	android:name
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:22:19-49
-activity#com.mrfalid.reminders.RemindersActivity
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:23:9-55
-	android:name
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:23:19-52
 activity#com.mrfalid.reminders.AddReminderActivity
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:24:9-57
+ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:22:9-57
 	android:name
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:24:19-54
+		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:22:19-54
 receiver#com.mrfalid.reminders.NotificationReceiver
-ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:26:9-83
+ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:23:9-83
 	android:exported
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:26:56-80
+		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:23:56-80
 	android:name
-		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:26:19-55
+		ADDED from /workspace/MyApp/app/src/main/AndroidManifest.xml:23:19-55
 uses-sdk
 INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /workspace/MyApp/app/src/main/AndroidManifest.xml
